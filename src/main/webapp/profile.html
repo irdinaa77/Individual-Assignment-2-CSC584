@@ -1,0 +1,256 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Personal Profile</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #f3efff, #edf5ff, #fff0f5);
+            margin: 0;
+            padding: 0;
+            color: #263445;
+        }
+
+        .navbar {
+            background: linear-gradient(90deg, #293b67, #594b91);
+            padding: 18px 8%;
+            color: white;
+            font-size: 20px;
+            font-weight: bold;
+            letter-spacing: 0.5px;
+        }
+
+        .navbar span {
+            color: #d9c8ff;
+        }
+
+        .main-container {
+            max-width: 950px;
+            margin: 45px auto;
+            padding: 0 20px;
+        }
+
+        .form-card {
+            background-color: white;
+            padding: 40px 45px;
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(79, 70, 130, 0.12);
+            border-top: 5px solid #8972d6;
+        }
+
+        h2 {
+            text-align: center;
+            color: #35416d;
+            margin-top: 0;
+            margin-bottom: 8px;
+            font-size: 27px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #9296ad;
+            font-size: 14px;
+            margin-bottom: 35px;
+        }
+
+        .form-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 22px;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .full-width {
+            grid-column: 1 / 3;
+        }
+
+        label {
+            font-size: 14px;
+            font-weight: bold;
+            margin-bottom: 9px;
+            color: #514c78;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 13px 14px;
+            border: 1px solid #e1dff0;
+            border-radius: 8px;
+            background-color: #fbfaff;
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+            color: #333;
+            transition: 0.2s;
+        }
+
+        input {
+            height: 46px;
+        }
+
+        textarea {
+            resize: vertical;
+            min-height: 110px;
+        }
+
+        input:focus, textarea:focus {
+            outline: none;
+            border-color: #9277df;
+            background-color: white;
+            box-shadow: 0 0 0 3px rgba(146, 119, 223, 0.13);
+        }
+
+        .submit-btn {
+            grid-column: 1 / 3;
+            width: 100%;
+            padding: 15px;
+            margin-top: 8px;
+            background: linear-gradient(90deg, #6655b5, #477fc4);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 15px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        .submit-btn:hover {
+            background: linear-gradient(90deg, #5745a5, #356eaf);
+            transform: translateY(-2px);
+            box-shadow: 0 5px 12px rgba(91, 76, 170, 0.2);
+        }
+
+        .navigation-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .navigation-links a {
+            flex: 1;
+            display: block;
+            text-align: center;
+            text-decoration: none;
+            padding: 14px;
+            border-radius: 8px;
+            background: #f0edff;
+            color: #6252ad;
+            font-size: 14px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .navigation-links a:hover {
+            background: #6252ad;
+            color: white;
+        }
+
+        @media (max-width: 600px) {
+            .form-card {
+                padding: 30px 22px;
+            }
+
+            .form-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .full-width, .submit-btn {
+                grid-column: 1;
+            }
+
+            .navigation-links {
+                flex-direction: column;
+            }
+
+            .navbar {
+                padding: 16px 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="navbar">
+        Personal <span>Profile</span> System
+    </div>
+
+    <div class="main-container">
+
+        <div class="form-card">
+
+            <h2>Personal Profile Form</h2>
+            <p class="subtitle">Enter your details below to create your profile.</p>
+
+            <form action="ProfileServlet" method="post">
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label>Name</label>
+                        <input type="text" name="name"
+                               placeholder="Enter your full name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Student ID</label>
+                        <input type="text" name="studentId"
+                               placeholder="Enter your student ID" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Programme</label>
+                        <input type="text" name="programme"
+                               placeholder="Enter your programme" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Email</label>
+                        <input type="email" name="email"
+                               placeholder="Enter your email address" required>
+                    </div>
+
+                    <div class="form-group full-width">
+                        <label>Hobbies</label>
+                        <input type="text" name="hobbies"
+                               placeholder="Enter your hobbies" required>
+                    </div>
+
+                    <div class="form-group full-width">
+                        <label>Short Self-Introduction</label>
+                        <textarea name="introduction"
+                                  placeholder="Tell us a little about yourself..."
+                                  required></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-btn">
+                        Submit Profile
+                    </button>
+
+                </div>
+
+            </form>
+
+            <div class="navigation-links">
+                <a href="viewProfiles.jsp">View All Profiles</a>
+                <a href="searchProfile.jsp">Search Student Profile</a>
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
