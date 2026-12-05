@@ -96,7 +96,7 @@ System Screenshots
 
 1\. Profile Form
 
-!\[Profile Form](screenshots/profile-form.png)
+[Profile Form](screenshots/profile-form.png)
 
 
 
