@@ -101,24 +101,23 @@ System Screenshots
 
 
 2\. Submitted Profile
-
-!\[Submitted Profile](screenshots/submitted-profile.png)
+[Submitted Profile](screenshots/submitted-profile.png)
 
 
 
 3\. View All Profiles
 
-!\[View All Profiles](screenshots/view-profiles.png)
+[View All Profiles](screenshots/view-profiles.png)
 
 
 
 4\. Search Student Profile
 
-!\[Search Profile](screenshots/search-profile.png)
+[Search Profile](screenshots/search-profile.png)
 
 
 
 5\. Search Result
 
-!\[Search Result](screenshots/search-result.png)
+[Search Result](screenshots/search-result.png)
 
